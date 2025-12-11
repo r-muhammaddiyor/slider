@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: url(../images/bg-hokage.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+}
+
+.main {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.content {
+  display: flex;
+  gap: 10px;
+}
+
+.hokage {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.hokage:hover {
+  opacity: 0.8;
+  box-shadow: 2px 2px 2px 2px black;
+  transition: 0.6s;
+}
